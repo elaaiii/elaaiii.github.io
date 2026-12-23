@@ -1,10 +1,10 @@
 # Ela Aliu
 
-Kjo eshte portfolio ne te cilen une punoj projekte te ndryshme
+Kjo eshte portfolio personale e imja
 
 ## Biografi
 
-Une jam studente ne shkenca kompjuterike.
+Une jam studente ne shkenca kompjuterike. Ketu i shperndaj projektet e mia.
 
 ## Projektet
 
